@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 DOMAIN = "wled_live"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 CONF_ALLOWED_HOSTS = "allowed_hosts"
 CONF_MAX_FPS = "max_fps"

@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="custom_components/wled_live/brand/dark_logo@2x.png">
+    <source media="(prefers-color-scheme: light)" srcset="custom_components/wled_live/brand/logo@2x.png">
+    <img alt="WLED Live Relay &amp; Card" src="custom_components/wled_live/brand/logo@2x.png" width="380">
+  </picture>
+</p>
+
 # WLED Live Relay & Card — Home Assistant
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
