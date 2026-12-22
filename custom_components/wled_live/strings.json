@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WLED Live Relay",
+        "description": "Autorisez uniquement les adresses IP (ou noms d'hôtes locaux) de vos contrôleurs WLED. Le relais ne se connecte qu'à la demande lorsqu'une carte est affichée.",
+        "data": {
+          "allowed_hosts": "Hôtes WLED autorisés (séparés par virgule ou retour à la ligne)",
+          "max_fps": "Fréquence maximale du relais (FPS)"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "Au moins une adresse IP ou un nom d'hôte valide est requis (sans http:// ni chemin)."
+    },
+    "abort": {
+      "already_configured": "WLED Live Relay est déjà configuré. Modifiez la liste via Configurer."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurer WLED Live Relay",
+        "description": "Ajoutez ou retirez les adresses IP de vos contrôleurs WLED autorisés.",
+        "data": {
+          "allowed_hosts": "Hôtes WLED autorisés (séparés par virgule ou retour à la ligne)",
+          "max_fps": "Fréquence maximale du relais (FPS)"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "Au moins une adresse IP ou un nom d'hôte valide est requis (sans http:// ni chemin)."
+    }
+  }
+}

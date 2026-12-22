@@ -1,0 +1,9 @@
+# Copy examples/xmastree/layout.json to /config/www/wled-layouts/xmastree.json
+type: custom:wled-live-card
+host: 192.168.1.50
+title: XmasTree
+layout: custom
+layout_url: /local/wled-layouts/xmastree.json
+bg_mode: silhouette
+show_controls: true
+show_view_toggles: true

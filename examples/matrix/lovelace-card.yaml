@@ -1,0 +1,9 @@
+# 2D LED Matrix example (e.g. 8x8 or 16x16 panel)
+type: custom:wled-live-card
+host: 192.168.1.52
+title: Kitchen Matrix 8x8
+layout: matrix
+width: 8
+height: 8
+serpentine: true
+show_controls: true

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WLED Live Relay",
+        "description": "Allow-list only the IP addresses (or local hostnames) of your WLED controllers. The relay connects on demand only while a card is open.",
+        "data": {
+          "allowed_hosts": "Allowed WLED hosts (comma or newline separated)",
+          "max_fps": "Maximum relay frame rate (FPS)"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "At least one valid IP address or hostname is required (no scheme or path)."
+    },
+    "abort": {
+      "already_configured": "WLED Live Relay is already configured. Update hosts via Configure."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure WLED Live Relay",
+        "description": "Add or remove allow-listed WLED controller addresses.",
+        "data": {
+          "allowed_hosts": "Allowed WLED hosts (comma or newline separated)",
+          "max_fps": "Maximum relay frame rate (FPS)"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "At least one valid IP address or hostname is required (no scheme or path)."
+    }
+  }
+}

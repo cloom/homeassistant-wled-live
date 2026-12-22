@@ -1,0 +1,7 @@
+# Multi-segment LED strip example (auto-detects LED count and active segments)
+type: custom:wled-live-card
+host: 192.168.1.51
+title: Living Room Strip
+layout: strip
+split_segments: true
+show_controls: true

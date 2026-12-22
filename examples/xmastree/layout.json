@@ -1,0 +1,48 @@
+{
+  "viewBox": [400, 425],
+  "outline_segment": 0,
+  "outline_color": "rgba(52, 211, 153, 0.24)",
+  "outline_fill": ["rgba(16, 120, 74, 0.18)", "rgba(6, 48, 34, 0.20)"],
+  "star_leds": [10],
+  "default_ledmap": [0, 1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 5, 15, 24, 10],
+  "shapes": [
+    {
+      "type": "rect",
+      "x": 178,
+      "y": 376,
+      "w": 44,
+      "h": 24,
+      "r": 5,
+      "fill": "rgba(120, 82, 52, 0.20)",
+      "stroke": "rgba(168, 120, 80, 0.28)",
+      "lineWidth": 1.2
+    }
+  ],
+  "leds": [
+    [355.0, 367.9, "Base droite"],
+    [303.1, 327.6, "Pente bas-droite"],
+    [265.9, 280.0, "Creux milieu-droit"],
+    [328.5, 264.2, "Pointe milieu-droite"],
+    [287.3, 216.6, "Pente milieu-droite"],
+    [241.7, 217.9, "Décoration droite"],
+    [253.6, 178.9, "Creux haut-droit"],
+    [295.7, 162.1, "Pointe haut-droite"],
+    [246.8, 110.1, "Pente haut-droite"],
+    [197.7,  65.1, "Sommet sapin"],
+    [203.4,  45.0, "Étoile"],
+    [151.3, 112.5, "Pente haut-gauche"],
+    [ 97.8, 165.5, "Pointe haut-gauche"],
+    [141.7, 181.1, "Creux haut-gauche"],
+    [107.6, 220.6, "Pente milieu-gauche"],
+    [109.9, 258.6, "Décoration gauche"],
+    [ 65.1, 265.6, "Pointe milieu-gauche"],
+    [129.0, 280.5, "Creux milieu-gauche"],
+    [ 88.4, 329.6, "Pente bas-gauche"],
+    [ 45.0, 373.0, "Base gauche"],
+    [105.3, 375.4, "Base 1"],
+    [166.8, 373.1, "Base 2"],
+    [225.2, 375.6, "Base 3"],
+    [288.4, 378.0, "Base 4"],
+    [241.6, 331.3, "Décoration bas-droite"]
+  ]
+}
